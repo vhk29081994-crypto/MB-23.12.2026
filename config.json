@@ -1,0 +1,957 @@
+{
+  "layers": [
+    {
+      "name": "MB_Level_18_Point",
+      "file": "data/mb_level_18_point.geojson",
+      "count": 27,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Point",
+        "fillColor": "#000000",
+        "strokeColor": "#000000",
+        "fillOpacity": 0.0,
+        "weight": 1.8,
+        "dashArray": "",
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "radius": 3,
+        "noFill": false,
+        "noSymbol": true,
+        "legendItems": [],
+        "classifyField": "",
+        "classifyColors": {}
+      },
+      "label": {
+        "enabled": true,
+        "fields": [
+          "Text"
+        ],
+        "separator": " - ",
+        "fontSize": 12,
+        "bold": false,
+        "color": "#ffff00",
+        "bufferEnabled": true,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0,
+        "hasExactLabels": true
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_27_Point",
+      "file": "data/mb_level_27_point.geojson",
+      "count": 112,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Point",
+        "fillColor": "#000000",
+        "strokeColor": "#000000",
+        "fillOpacity": 0.0,
+        "weight": 1.8,
+        "dashArray": "",
+        "radius": 2,
+        "noFill": false,
+        "noSymbol": true,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": true,
+        "fields": [
+          "Text"
+        ],
+        "separator": " - ",
+        "fontSize": 12,
+        "fontFamily": "Arial",
+        "bold": false,
+        "italic": false,
+        "color": "#111111",
+        "bufferEnabled": true,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0,
+        "hasExactLabels": true
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_60_LineString",
+      "file": "data/mb_level_60_linestring.geojson",
+      "count": 12,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink",
+        "OGR_STYLE"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink",
+        "OGR_STYLE"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Line",
+        "fillColor": "#ff0000",
+        "strokeColor": "#ff0000",
+        "fillOpacity": 0.9,
+        "weight": 1.0,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_61_LineString",
+      "file": "data/mb_level_61_linestring.geojson",
+      "count": 11,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Line",
+        "fillColor": "#ffff00",
+        "strokeColor": "#ffff00",
+        "fillOpacity": 0.9,
+        "weight": 1.0,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_61_Point",
+      "file": "data/mb_level_61_point.geojson",
+      "count": 7,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Point",
+        "fillColor": "#000000",
+        "strokeColor": "#000000",
+        "fillOpacity": 0.0,
+        "weight": 1.8,
+        "dashArray": "",
+        "radius": 2,
+        "noFill": false,
+        "noSymbol": true,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": true,
+        "fields": [
+          "Text"
+        ],
+        "separator": " - ",
+        "fontSize": 12,
+        "fontFamily": "Arial",
+        "bold": false,
+        "italic": false,
+        "color": "#ffff00",
+        "bufferEnabled": true,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0,
+        "hasExactLabels": true
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_61_Polygon",
+      "file": "data/mb_level_61_polygon.geojson",
+      "count": 86,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Polygon",
+        "fillColor": "#0013ff",
+        "strokeColor": "#0013ff",
+        "fillOpacity": 1.0,
+        "weight": 1.4,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "diag45",
+        "patternSize": 5,
+        "classifyField": "ColorIndex",
+        "classifyColors": {
+          "1": "#0013ff",
+          "4": "#e9ff06"
+        },
+        "legendItems": [
+          {
+            "label": "1",
+            "fillColor": "#0013ff",
+            "strokeColor": "#0013ff",
+            "noFill": false,
+            "fillPattern": "diag45"
+          },
+          {
+            "label": "4",
+            "fillColor": "#e9ff06",
+            "strokeColor": "#e9ff06",
+            "noFill": false,
+            "fillPattern": "diag45"
+          }
+        ]
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_62_LineString",
+      "file": "data/mb_level_62_linestring.geojson",
+      "count": 1,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Line",
+        "fillColor": "#ff0000",
+        "strokeColor": "#ff0000",
+        "fillOpacity": 0.9,
+        "weight": 1.0,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_62_Point",
+      "file": "data/mb_level_62_point.geojson",
+      "count": 42,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Point",
+        "fillColor": "#000000",
+        "strokeColor": "#000000",
+        "fillOpacity": 0.0,
+        "weight": 1.8,
+        "dashArray": "",
+        "radius": 2,
+        "noFill": false,
+        "noSymbol": true,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": true,
+        "fields": [
+          "Text"
+        ],
+        "separator": " - ",
+        "fontSize": 12,
+        "fontFamily": "Arial",
+        "bold": false,
+        "italic": false,
+        "color": "#00ff00",
+        "bufferEnabled": true,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0,
+        "hasExactLabels": true
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_62_Polygon",
+      "file": "data/mb_level_62_polygon.geojson",
+      "count": 5,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Polygon",
+        "fillColor": "#db2777",
+        "strokeColor": "#0013ff",
+        "fillOpacity": 0.35,
+        "weight": 2.9,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "ColorIndex",
+        "classifyColors": {
+          "1": "#db2777",
+          "3": "#db2777",
+          "4": "#e9ff06"
+        },
+        "legendItems": [
+          {
+            "label": "1",
+            "fillColor": "#db2777",
+            "strokeColor": "#0013ff",
+            "noFill": false,
+            "fillPattern": "solid"
+          },
+          {
+            "label": "3",
+            "fillColor": "#db2777",
+            "strokeColor": "#ff0006",
+            "noFill": false,
+            "fillPattern": "solid"
+          },
+          {
+            "label": "4",
+            "fillColor": "#e9ff06",
+            "strokeColor": "#e9ff06",
+            "noFill": false,
+            "fillPattern": "diag45"
+          }
+        ]
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_63_LineString",
+      "file": "data/mb_level_63_linestring.geojson",
+      "count": 2,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Line",
+        "fillColor": "#ff0000",
+        "strokeColor": "#ff0000",
+        "fillOpacity": 0.9,
+        "weight": 1.0,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_63_Point",
+      "file": "data/mb_level_63_point.geojson",
+      "count": 6,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Point",
+        "fillColor": "#000000",
+        "strokeColor": "#000000",
+        "fillOpacity": 0.0,
+        "weight": 1.8,
+        "dashArray": "",
+        "radius": 2,
+        "noFill": false,
+        "noSymbol": true,
+        "fillPattern": "solid",
+        "patternSize": 8,
+        "classifyField": "",
+        "classifyColors": {},
+        "legendItems": []
+      },
+      "label": {
+        "enabled": true,
+        "fields": [
+          "Text"
+        ],
+        "separator": " - ",
+        "fontSize": 12,
+        "fontFamily": "Arial",
+        "bold": false,
+        "italic": false,
+        "color": "#ffff00",
+        "bufferEnabled": true,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0,
+        "hasExactLabels": true
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_63_Polygon",
+      "file": "data/mb_level_63_polygon.geojson",
+      "count": 34,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Polygon",
+        "fillColor": "#0013ff",
+        "strokeColor": "#0013ff",
+        "fillOpacity": 1.0,
+        "weight": 1.4,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "diag45",
+        "patternSize": 5,
+        "classifyField": "ColorIndex",
+        "classifyColors": {
+          "1": "#0013ff",
+          "3": "#ff0006"
+        },
+        "legendItems": [
+          {
+            "label": "1",
+            "fillColor": "#0013ff",
+            "strokeColor": "#0013ff",
+            "noFill": false,
+            "fillPattern": "diag45"
+          },
+          {
+            "label": "3",
+            "fillColor": "#ff0006",
+            "strokeColor": "#ff0006",
+            "noFill": false,
+            "fillPattern": "diag45"
+          }
+        ]
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    },
+    {
+      "name": "MB_Level_63_Polygon copy",
+      "file": "data/mb_level_63_polygon_copy.geojson",
+      "count": 34,
+      "fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "search_fields": [
+        "fid",
+        "Type",
+        "Level",
+        "GraphicGroup",
+        "ColorIndex",
+        "Weight",
+        "Style",
+        "EntityNum",
+        "MSLink",
+        "Text",
+        "ULink"
+      ],
+      "field_aliases": {},
+      "style": {
+        "geomType": "Polygon",
+        "fillColor": "#0013ff",
+        "strokeColor": "#0013ff",
+        "fillOpacity": 1.0,
+        "weight": 1.4,
+        "dashArray": "",
+        "radius": 5,
+        "noFill": false,
+        "noSymbol": false,
+        "fillPattern": "diag45",
+        "patternSize": 5,
+        "classifyField": "ColorIndex",
+        "classifyColors": {
+          "1": "#0013ff",
+          "3": "#ff0006"
+        },
+        "legendItems": [
+          {
+            "label": "1",
+            "fillColor": "#0013ff",
+            "strokeColor": "#0013ff",
+            "noFill": false,
+            "fillPattern": "diag45"
+          },
+          {
+            "label": "3",
+            "fillColor": "#ff0006",
+            "strokeColor": "#ff0006",
+            "noFill": false,
+            "fillPattern": "diag45"
+          }
+        ]
+      },
+      "label": {
+        "enabled": false,
+        "fields": [],
+        "separator": " - ",
+        "fontSize": 11,
+        "fontFamily": "Arial, sans-serif",
+        "bold": false,
+        "italic": false,
+        "color": "#0f172a",
+        "bufferEnabled": false,
+        "bufferColor": "#ffffff",
+        "minZoom": 0,
+        "maxZoom": 0
+      },
+      "display": {
+        "hiddenByDefault": false,
+        "cluster": false
+      }
+    }
+  ]
+}
